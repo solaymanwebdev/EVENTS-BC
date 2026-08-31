@@ -1,4 +1,4 @@
-#myBox{
+#myBox {
     background: lightgreen;
     height: 300px;
     width: 300px;
@@ -8,4 +8,37 @@
     display: flex;
     align-items: center;
     text-align: center;
+}
+
+#myBtn {
+    padding: 10px 15px;
+    border-radius: 5px;
+    background: rgb(204, 204, 255);
+    font-size: 3rem;
+    color: white;
+    font-weight: bold;
+    border: none;
+    outline: none;
+}
+
+#myTask{
+    background: lightgreen;
+    height: 300px;
+    width: 300px;
+    font-size: 4.5rem;
+    font-weight: bold;
+    font-family: verdana;
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+#hitBtn{
+    background: rgb(81, 157, 110);
+    padding: 15px 25px;
+    font-size: 2rem;
+    font-weight: bold;
+    color: white;
+    border: none;
+    outline: none;
+    border-radius: 5px;
 }
